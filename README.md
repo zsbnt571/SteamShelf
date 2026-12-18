@@ -2,13 +2,13 @@
 
 在自己的 [Steam 社区库存](https://steamcommunity.com/my/inventory/) 里挑选物品，查看最低卖单，再把数量和目标价填入 Steam 的批量出售表单。**创建挂单和手机确认始终由你完成。**
 
-[下载最新版本](https://github.com/zsbnt571/SteamShelf/releases/latest) · [使用说明](SteamShelf/使用说明.txt) · [隐私说明](PRIVACY.md) · [报告问题](https://github.com/zsbnt571/SteamShelf/issues)
+[下载 SteamShelf 0.2.16 ZIP](https://github.com/zsbnt571/SteamShelf/raw/refs/heads/main/dist/SteamShelf-0.2.16.zip) · [发布记录](https://github.com/zsbnt571/SteamShelf/releases) · [使用说明](SteamShelf/使用说明.txt) · [隐私说明](PRIVACY.md) · [报告问题](https://github.com/zsbnt571/SteamShelf/issues)
 
 ![在库存页按类型选择物品并查看每件目标价，示例使用模拟库存](store/inventory.png)
 
 ## 安装
 
-1. 在 [Releases](https://github.com/zsbnt571/SteamShelf/releases) 下载以 `SteamShelf-` 开头、带版本号的 ZIP，解压到一个准备长期保留的文件夹。若装过旧版，请先停用旧版。
+1. [下载安装包](https://github.com/zsbnt571/SteamShelf/raw/refs/heads/main/dist/SteamShelf-0.2.16.zip)，解压到一个准备长期保留的文件夹。若装过旧版，请先停用旧版。
 2. 在 Chrome 111 或更高版本打开 `chrome://extensions/`，打开「开发者模式」，点「加载已解压的扩展程序」，选择含有 `manifest.json` 的目录。若下载的是整个仓库，请选其中的 `SteamShelf/` 子目录。
 3. 在 Chrome 登录 Steam 社区，刷新自己的库存页。工具栏会出现在库存上方，点击扩展图标或按 `Alt+Shift+S` 可重新显示。
 
