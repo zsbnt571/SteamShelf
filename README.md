@@ -1,5 +1,6 @@
 # SteamShelf - Steam 批量出售助手
 
+AI 顺手搓的小工具估计后面不会更新 !!!
 在自己的 [Steam 社区库存](https://steamcommunity.com/my/inventory/) 里挑选物品，查看最低卖单，再把数量和目标价填入 Steam 的批量出售表单。**创建挂单和手机确认始终由你完成。**
 
 [下载 SteamShelf 0.2.16 ZIP](https://github.com/zsbnt571/SteamShelf/releases/download/v0.2.16/SteamShelf-0.2.16.zip) · [发布记录](https://github.com/zsbnt571/SteamShelf/releases) · [使用说明](SteamShelf/使用说明.txt) · [隐私说明](PRIVACY.md) · [报告问题](https://github.com/zsbnt571/SteamShelf/issues)
