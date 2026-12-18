@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SteamShelf · 打开 Steam 库存</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><img src="icons/logo.svg" alt="" width="32" height="32">SteamShelf<span>0.2.16</span></header>
+    <h1>直接在库存里批量定价</h1>
+    <p>在 Chrome 登录 Steam 社区即可。无需 SteamDB 插件或 Steam 客户端。</p>
+    <a href="https://steamcommunity.com/my/inventory/">打开我的 Steam 库存 <span aria-hidden="true">→</span></a>
+    <ol>
+      <li><strong>选择物品</strong>点「选 50 张卡牌」选取普通卡，重复逐张计数。可用右侧箭头改选闪卡、表情等类型。</li>
+      <li><strong>自动定价</strong>只查这次选中的物品，按钱包币种从最低卖单减价。目标价无法挂出时自动向下找最近可用价，低于底价则跳过。</li>
+      <li><strong>核对价格</strong>点「去核对」，从查价结束起满 1 秒打开出售页。核对买方支付、数量和到手金额后自行上架。Steam 受理后，回原库存页再选下一批。</li>
+    </ol>
+    <p>每次最多选 50 件，余下的物品不自动选取。Steam 明确提示物品种类过多时会自动缩小。库存的「更多设置」里可查看本机批量记录。已有提交记录时，请先核对市场记录和手机确认。</p>
+    <details><summary>库存上方没有出现「SteamShelf」？</summary>
+      <p>在 Chrome 地址栏输入 <code>chrome://extensions/</code>，找到「SteamShelf」，点圆形箭头重新加载。确认版本是 0.2.16，允许扩展在 Steam 社区运行，然后刷新自己的库存页。</p>
+      <p>第一次使用时，打开「开发者模式」，点「加载已解压的扩展程序」，选择含有 manifest.json 的 SteamShelf 文件夹。</p>
+    </details>
+    <footer>这是使用说明页，不会读取库存或提交订单。第三方工具可能存在帐号风险。</footer>
+  </main>
+</body>
+</html>

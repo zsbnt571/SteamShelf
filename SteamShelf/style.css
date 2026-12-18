@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#25445e,transparent 72%),#101a25;color:#ebf5ff;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;min-height:100vh;padding:clamp(16px,7vh,74px) 15px}
+main{margin:auto;max-width:660px;border:1px solid #35536a;border-radius:14px;padding:clamp(20px,5vw,42px);background:#17293b;box-shadow:0 16px 40px #09121c50}
+header{display:flex;gap:10px;align-items:center;font-size:19px;font-weight:650}
+header span,footer{color:#99b2c8;font-weight:400;font-size:13px}
+h1{font-size:clamp(23px,5.4vw,32px);line-height:1.32;letter-spacing:.015em;margin:28px 0 8px}
+p{margin:0 0 20px;color:#bed1e3}
+a{display:inline-flex;gap:14px;align-items:center;border-radius:6px;text-decoration:none;background:#65ccff;color:#09213a;font-weight:650;padding:11px 20px}
+a:hover{background:#8adaff}
+ol{padding:22px 0;margin:26px 0 16px;border-block:1px solid #30485c;list-style:none;counter-reset:steps;display:grid;gap:18px}
+li{counter-increment:steps;display:grid;grid-template-columns:30px 1fr;align-items:start;column-gap:12px;font-size:14px;color:#bdd0e0}
+li:before{content:counter(steps);grid-row:1/3;text-align:center;border-radius:50%;background:#204462;color:#88d9ff;font:bold 15px/30px "Segoe UI",sans-serif}
+strong{color:#f2f8fc;font-size:15px;display:block}
+summary{cursor:pointer;color:#88d7ff;font-size:14px}details p{font-size:14px;overflow-wrap:anywhere;margin:10px 0}code{color:#fff}footer{margin-top:18px}

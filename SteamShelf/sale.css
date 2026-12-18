@@ -1,0 +1,7 @@
+.qs022-locked #market_multisell_createlistings{filter:grayscale(1);opacity:.5;cursor:not-allowed}
+.qs022-price-hint{display:block;margin-top:5px;font:600 13px/1.4 "Microsoft YaHei",sans-serif;color:#ffc378;white-space:normal}
+.qs022-price-hint.qs022-ok{color:#abe481}
+#qs022-limit{display:block;clear:both;margin:6px auto;color:#ffcf84;font:13px/1.5 "Microsoft YaHei",sans-serif;max-width:610px;overflow-wrap:anywhere}
+#qs022-limit[hidden],#qs022-limit button[hidden]{display:none}
+#qs022-limit button{cursor:pointer;margin-left:8px;padding:4px 9px;background:#315b78;border:0;border-radius:3px;color:#d9ebf7;font:inherit}
+#qs022-limit button:hover{background:#38739d}

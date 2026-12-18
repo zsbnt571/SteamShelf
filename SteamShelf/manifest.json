@@ -1,0 +1,111 @@
+{
+  "name": "SteamShelf - Steam 批量出售助手",
+  "short_name": "SteamShelf",
+  "homepage_url": "https://github.com/zsbnt571/SteamShelf",
+  "description": "在 Steam 库存按类型选取最多 50 件物品，查询最低卖单，按钱包币种计算并自动填入价格。核对数量和到手金额后，由你在 Steam 确认上架。",
+  "manifest_version": 3,
+  "version": "0.2.16",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      }
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "SteamShelf · 显示库存内工具栏",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self'; base-uri 'none'; form-action 'none'"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://steamcommunity.com/my/inventory*",
+        "https://steamcommunity.com/id/*/inventory*",
+        "https://steamcommunity.com/profiles/*/inventory*"
+      ],
+      "world": "MAIN",
+      "js": [
+        "fees.js",
+        "reader.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/my/inventory*",
+        "https://steamcommunity.com/id/*/inventory*",
+        "https://steamcommunity.com/profiles/*/inventory*"
+      ],
+      "css": [
+        "tiles.css"
+      ],
+      "js": [
+        "app.js",
+        "core.js",
+        "book.js",
+        "client.js",
+        "inventory.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/market/multisell*"
+      ],
+      "js": [
+        "guard.js"
+      ],
+      "css": [
+        "sale.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/market/multisell*"
+      ],
+      "world": "MAIN",
+      "js": [
+        "fees.js",
+        "form.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://steamcommunity.com/market/multisell*"
+      ],
+      "js": [
+        "app.js",
+        "core.js",
+        "book.js",
+        "client.js",
+        "recovery.js",
+        "sale-bar.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
